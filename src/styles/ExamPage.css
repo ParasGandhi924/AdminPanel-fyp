@@ -1,0 +1,79 @@
+/* ExamPage.css */
+.exam-data {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  padding: 20px;
+}
+
+.exam-data h1 {
+  margin-bottom: 20px;
+  font-size: 28px;
+  color: #333;
+}
+
+.card-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+  padding: 20px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.card {
+  background: #fcd343;
+  border-radius: 10px;
+  border: 2px solid black;
+  padding: 20px;
+  text-align: center;
+  transition: 0.3s;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.exam-name {
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.status {
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-weight: bold;
+  display: inline-block;
+  margin-bottom: 10px;
+}
+
+/* Status Colors */
+.ongoing { background: #ffe8d6; color: #ff8c00; }
+.completed { background: #d4edda; color: #155724; }
+.upcoming { background: #e2e3e5; color: #495057; }
+
+.info {
+  font-size: 14px;
+}
+
+.btn {
+  background: #fcd343;
+  border: none;
+  padding: 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.btn:hover {
+  background: #ffd84f;
+  transform: translateY(-2px);
+}
+
+#backExamBtn {
+  margin-top: 20px;
+}

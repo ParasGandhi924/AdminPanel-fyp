@@ -1,0 +1,26 @@
+.hallticket-container {
+  padding: 30px;
+  text-align: center;
+  font-family: "Poppins", sans-serif;
+  background: #f4f9f9;
+  min-height: 100vh;
+}
+
+.hallticket-card {
+  margin: 20px auto;
+  background: white;
+  width: 400px;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.15);
+  text-align: left;
+}
+
+.hallticket-card p {
+  font-size: 16px;
+  margin: 10px 0;
+}
+
+.hallticket-card strong {
+  color: teal;
+}
